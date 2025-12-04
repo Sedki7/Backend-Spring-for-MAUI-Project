@@ -1,0 +1,11 @@
+com\example\spring_boot\repositories\ProjectRepository.class
+com\example\spring_boot\request_dtos\CreateProject.class
+com\example\spring_boot\models\User.class
+com\example\spring_boot\Application.class
+com\example\spring_boot\controllers\ProjectController.class
+com\example\spring_boot\controllers\UserController.class
+com\example\spring_boot\models\Project.class
+com\example\spring_boot\repositories\UserRepository.class
+com\example\spring_boot\services\UserService.class
+com\example\spring_boot\request_dtos\CreateTask.class
+com\example\spring_boot\services\ProjectService.class

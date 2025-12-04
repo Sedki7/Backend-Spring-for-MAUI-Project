@@ -1,0 +1,15 @@
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\Application.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\controllers\ProjectController.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\controllers\TaskController.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\controllers\UserController.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\models\Project.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\models\Task.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\models\User.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\repositories\ProjectRepository.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\repositories\TaskRepository.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\repositories\UserRepository.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\request_dtos\CreateProject.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\request_dtos\CreateTask.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\services\ProjectService.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\services\TaskService.java
+C:\Users\sedki\OneDrive\Bureau\springBoot\backend-spring\src\main\java\com\example\spring_boot\services\UserService.java
